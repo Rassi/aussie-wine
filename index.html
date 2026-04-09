@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Clips</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background: #fff;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 720px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    h1 {
+      font-size: 22px;
+      font-weight: 500;
+      margin: 0 0 2rem;
+    }
+    .clip {
+      margin-bottom: 2.5rem;
+    }
+    h2 {
+      font-size: 16px;
+      font-weight: 500;
+      margin: 0 0 0.25rem;
+    }
+    p {
+      font-size: 14px;
+      color: #666;
+      margin: 0 0 0.75rem;
+    }
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #e0e0e0;
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Video clips</h1>
+
+    <div class="clip">
+      <h2>Clip 1</h2>
+      <p>Plays from 0:00 to 0:51</p>
+      <div class="video-wrapper">
+        <iframe
+          src="https://www.youtube.com/embed/9LmK7zTGqsg?start=0&end=51&autoplay=0&rel=0"
+          frameborder="0"
+          allowfullscreen
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture">
+        </iframe>
+      </div>
+    </div>
+
+    <div class="clip">
+      <h2>Clip 2</h2>
+      <p>Plays from 21:35 to 24:23</p>
+      <div class="video-wrapper">
+        <iframe
+          src="https://www.youtube.com/embed/9LmK7zTGqsg?start=1295&end=1463&autoplay=0&rel=0"
+          frameborder="0"
+          allowfullscreen
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture">
+        </iframe>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
